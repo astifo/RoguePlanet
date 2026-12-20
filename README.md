@@ -1,3 +1,5 @@
+<img src=".github/astifo/banner.svg" alt="RoguePlanet · Astifo" width="100%">
+
 # RoguePlanet
 RoguePlanet Windows Defender Vulnerability
 
@@ -14,3 +16,7 @@ The race condition part is a bit interesting, I believe (but not sure) that a re
 If the exploit succeeds, a SYSTEM shell will be spawned
 
 <img width="2350" height="1226" alt="RoguePlanet" src="https://github.com/user-attachments/assets/2d50fadd-ceb2-4289-a432-cc05fbb4eb40" />
+
+---
+
+<p align="center"><a href="https://github.com/astifo"><img src=".github/astifo/signoff.svg" width="300" alt="Made with 🤍 by Astifo"></a></p>
